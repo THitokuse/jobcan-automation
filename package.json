@@ -11,6 +11,6 @@
   "license": "ISC",
   "dependencies": {
     "node-cron": "^2.0.3",
-    "puppeteer": "^4.0.0"
+    "puppeteer": "^25.4.0"
   }
 }
